@@ -47,3 +47,8 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--2079--6232-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-2079-6232) [![X](https://img.shields.io/badge/X-Faust92791703-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Faust92791703) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Azamat_Safarov-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azamat-safarov-4a37b93a7/)
 
 <sub>Open to collaboration on source-linked datasets and atlases - anywhere the citation has to survive a reviewer.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzamatSafarov/AzamatSafarov/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/AzamatSafarov/AzamatSafarov/output/github-contribution-grid-snake.svg" alt="Contribution grid snake" width="100%">
+</picture>
