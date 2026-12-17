@@ -23,7 +23,7 @@
 
 <a href="https://transcribe-arena.vercel.app"><img src="assets/asr-arena.png" width="880" alt="Transcribe Arena - ranked catalogue of ASR models"></a>
 
-**[Transcribe Arena](https://transcribe-arena.vercel.app)** - a benchmark-style arena for speech recognition models. 67 models across 13 families and 103 languages, ranked per cluster instead of one overloaded chart: streaming, multilingual, translation, on-device, quality-first. Every model has a page with architecture, licence, languages and speed, so the comparison starts from capabilities rather than from a leaderboard number. [Live](https://transcribe-arena.vercel.app)
+**[Transcribe Arena](https://github.com/AzamatSafarov/transcribe-arena)** - a benchmark-style arena for speech recognition models. 67 models across 13 families and 103 languages, ranked per cluster instead of one overloaded chart: streaming, multilingual, translation, on-device, quality-first. Every model has a page with architecture, licence, languages and speed, so the comparison starts from capabilities rather than from a leaderboard number. [Repository](https://github.com/AzamatSafarov/transcribe-arena) · [Live](https://transcribe-arena.vercel.app)
 
 ## Tooling
 
