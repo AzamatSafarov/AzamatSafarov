@@ -10,14 +10,20 @@
 
 |  |  |
 |:--|:--|
-| <a href="https://polis-network-atlas.vercel.app"><img src="assets/civitas-atlas.png" width="430" alt="Civitas Atlas - map of network communities"></a> | <a href="https://repo-khaki-phi.vercel.app/atlas.html"><img src="assets/africa-atlas.png" width="430" alt="Zonal Sovereignty Atlas - crypto regimes in Africa"></a> |
-| **Civitas Atlas**<br>126 communities, network states and experimental cities on one map, each with its sources and a reviewed record. [Repository](https://github.com/AzamatSafarov/civitas-atlas) · [Live](https://polis-network-atlas.vercel.app) | **Zonal Sovereignty Atlas**<br>19 African states, 173 observations, 2013-2026: how crypto regimes move, and which ones publish their licences at all. [Repository](https://github.com/AzamatSafarov/africa-zonal-sovereignty) · [Live](https://repo-khaki-phi.vercel.app/atlas.html) |
+| <a href="https://polis-network-atlas.vercel.app"><img src="assets/civitas-atlas.png" width="430" alt="Civitas Atlas - map of network communities"></a> | <a href="https://africa-zonal-sovereignty.vercel.app/atlas"><img src="assets/africa-atlas.png" width="430" alt="Zonal Sovereignty Atlas - crypto regimes in Africa"></a> |
+| **Civitas Atlas**<br>126 communities, network states and experimental cities on one map, each with its sources and a reviewed record. [Repository](https://github.com/AzamatSafarov/civitas-atlas) · [Live](https://polis-network-atlas.vercel.app) | **Zonal Sovereignty Atlas**<br>19 African states, 173 observations, 2013-2026: how crypto regimes move, and which ones publish their licences at all. [Repository](https://github.com/AzamatSafarov/africa-zonal-sovereignty) · [Live](https://africa-zonal-sovereignty.vercel.app/atlas) |
 
 ## Reading projects
 
 <a href="https://vitalik-buterin-reader.vercel.app"><img src="assets/vitalik-reader.png" width="880" alt="Vitalik Reader - reading interface for 176 articles"></a>
 
 **[Vitalik Reader](https://github.com/AzamatSafarov/vitalik-buterin-reader)** - 176 articles by Vitalik Buterin, collected from official sources into one reading interface: categories, word counts, a selected path through the texts on governance, voting, validation and network states. [Live](https://vitalik-buterin-reader.vercel.app)
+
+## Arena
+
+<a href="https://transcribe-arena.vercel.app"><img src="assets/asr-arena.png" width="880" alt="Transcribe Arena - ranked catalogue of ASR models"></a>
+
+**[Transcribe Arena](https://transcribe-arena.vercel.app)** - a benchmark-style arena for speech recognition models. 67 models across 13 families and 103 languages, ranked per cluster instead of one overloaded chart: streaming, multilingual, translation, on-device, quality-first. Every model has a page with architecture, licence, languages and speed, so the comparison starts from capabilities rather than from a leaderboard number. [Live](https://transcribe-arena.vercel.app)
 
 ## Tooling
 
