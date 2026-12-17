@@ -49,6 +49,6 @@
 <sub>Open to collaboration on source-linked datasets and atlases - anywhere the citation has to survive a reviewer.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzamatSafarov/AzamatSafarov/output/github-contribution-grid-snake-dark.svg?v=2">
-  <img src="https://raw.githubusercontent.com/AzamatSafarov/AzamatSafarov/output/github-contribution-grid-snake.svg?v=2" alt="Contribution grid snake" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzamatSafarov/AzamatSafarov/output/github-contribution-grid-snake-dark.svg?v=3">
+  <img src="https://raw.githubusercontent.com/AzamatSafarov/AzamatSafarov/output/github-contribution-grid-snake.svg?v=3" alt="Contribution grid snake" width="100%">
 </picture>
