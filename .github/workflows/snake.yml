@@ -24,19 +24,20 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=#A6402C
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#C0503A
 
-      - name: trim the top margin so the grid sits flush
+      - name: crop to the grid, drop the progress bar
         run: |
           python3 - <<'PY'
-          import glob
+          import glob, re
           old = 'viewBox="-16 -32 880 192" width="880" height="192"'
-          new = 'viewBox="-16 -6 880 166" width="880" height="166"'
+          new = 'viewBox="-16 -6 880 124" width="880" height="124"'
           for path in glob.glob('dist/*.svg'):
               s = open(path, encoding='utf-8').read()
+              s = re.sub(r'<rect class="u[^"]*"[^>]*/>', '', s)
               open(path, 'w', encoding='utf-8').write(s.replace(old, new))
           PY
 
       - name: push snake to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
